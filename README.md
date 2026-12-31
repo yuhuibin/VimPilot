@@ -10,7 +10,7 @@ Native Vim-first keyboard navigation, smooth scrolling & window tiling for macOS
 
 **English** | [简体中文](README.zh-CN.md)
 
-[![Platform](https://img.shields.io/badge/macOS-26%2B%20Apple%20Silicon-0B0D10?style=flat-square&logo=apple&logoColor=white)](https://github.com/yuhuibin/VimPilot/releases/latest)
+[![Platform](https://img.shields.io/badge/macOS-14%2B%20Universal-0B0D10?style=flat-square&logo=apple&logoColor=white)](https://github.com/yuhuibin/VimPilot/releases/latest)
 [![Built with](https://img.shields.io/badge/Built%20with-Pure%20Native%20Swift-F05138?style=flat-square&logo=swift&logoColor=white)](https://github.com/yuhuibin/VimPilot)
 [![Privacy](https://img.shields.io/badge/Privacy-100%25%20Local%20%26%20Offline-9FEF00?style=flat-square&labelColor=0B0D10)](https://github.com/yuhuibin/VimPilot#100-local--private)
 [![Release](https://img.shields.io/badge/Early%20Access-v0.1.0-blue?style=flat-square)](https://github.com/yuhuibin/VimPilot/releases/latest)
@@ -78,12 +78,12 @@ Modern desktop apps bury actions behind tiny icons, nested menus, and endless sc
 ## Installation (Early Access v0.1.0)
 
 ### Requirements
-- **Apple Silicon** Mac (`arm64`)
-- **macOS 26.0+**
+- **Apple Silicon & Intel** Mac (Universal binary: `arm64` + `x86_64`)
+- **macOS 14.0+** (Sonoma or later)
 
 ### Download & Setup
 
-1. Download the latest **`VimPilot-v0.1.0-arm64.dmg`** (or `.zip`) from [**GitHub Releases**](https://github.com/yuhuibin/VimPilot/releases/latest).
+1. Download the latest **`VimPilot-v0.1.0-universal.dmg`** (or `.zip`) from [**GitHub Releases**](https://github.com/yuhuibin/VimPilot/releases/latest).
 2. Drag **`VimPilot.app`** into your `/Applications` folder.
 3. Because this early-access preview is **not yet notarized** with an Apple Developer ID, run this once in Terminal if macOS Gatekeeper blocks launch:
    ```sh

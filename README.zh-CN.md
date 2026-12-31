@@ -10,7 +10,7 @@
 
 [English](README.md) | **简体中文**
 
-[![平台](https://img.shields.io/badge/macOS-26%2B%20Apple%20Silicon-0B0D10?style=flat-square&logo=apple&logoColor=white)](https://github.com/yuhuibin/VimPilot/releases/latest)
+[![平台](https://img.shields.io/badge/macOS-14%2B%20Universal-0B0D10?style=flat-square&logo=apple&logoColor=white)](https://github.com/yuhuibin/VimPilot/releases/latest)
 [![技术栈](https://img.shields.io/badge/Built%20with-Pure%20Native%20Swift-F05138?style=flat-square&logo=swift&logoColor=white)](https://github.com/yuhuibin/VimPilot)
 [![隐私安全](https://img.shields.io/badge/Privacy-100%25%20%E6%9C%AC%E5%9C%B0%E7%A6%BB%E7%BA%BF-9FEF00?style=flat-square&labelColor=0B0D10)](https://github.com/yuhuibin/VimPilot#%E6%A0%B8%E5%BF%83%E7%89%B9%E6%80%A7)
 [![版本](https://img.shields.io/badge/Early%20Access-v0.1.0-blue?style=flat-square)](https://github.com/yuhuibin/VimPilot/releases/latest)
@@ -78,12 +78,12 @@
 ## 安装指南（早期内测 v0.1.0）
 
 ### 系统要求
-- **Apple Silicon** 芯片 Mac（`arm64`）
-- **macOS 26.0+**
+- **Apple Silicon 与 Intel** Mac（Universal 通用架构：`arm64` + `x86_64`）
+- **macOS 14.0+**（Sonoma 及以上）
 
 ### 下载与首次启动
 
-1. 前往 [**GitHub Releases**](https://github.com/yuhuibin/VimPilot/releases/latest) 下载最新的 **`VimPilot-v0.1.0-arm64.dmg`**（或 `.zip`）。
+1. 前往 [**GitHub Releases**](https://github.com/yuhuibin/VimPilot/releases/latest) 下载最新的 **`VimPilot-v0.1.0-universal.dmg`**（或 `.zip`）。
 2. 将 **`VimPilot.app`** 拖入 `/Applications`（应用程序）目录。
 3. 由于当前内测版**暂未经过 Apple Developer ID 公证**，若首次打开提示“无法验证开发者”或“已损坏”，在终端执行一次以下命令即可放行：
    ```sh
