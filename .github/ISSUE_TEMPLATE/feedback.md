@@ -1,6 +1,6 @@
 ---
 name: Early Access Feedback / 内测反馈
-about: Share workflow feedback, feature ideas, or pricing thoughts for VimPilot (瞬键)
+about: Share workflow feedback or feature ideas for VimPilot (瞬键)
 title: "[Feedback] "
 labels: feedback
 ---
@@ -12,6 +12,4 @@ labels: feedback
 
 ### 3. What felt rough or missing? / 哪些地方不够顺手或还缺少功能？
 
-### 4. Commercialization check (optional) / 商业化调研（选填）
-- If VimPilot ships as a polished, notarized Mac app, what pricing model would you prefer? (e.g., one-time purchase / annual license / free tier + Pro)
-- What is the #1 feature that would make it a must-buy for you?
+### 4. Anything else? / 其他建议（选填）

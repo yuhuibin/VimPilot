@@ -98,11 +98,11 @@ Modern desktop apps bury actions behind tiny icons, nested menus, and endless sc
 
 ---
 
-## Early Access Research & Feedback
+## Feedback & Community
 
-We're actively shaping **VimPilot** before its public commercial launch — your real-world workflows matter directly.
+We're actively improving **VimPilot** — your real-world feedback and workflows help shape every release.
 
-- **[Share Feedback & Feature Requests](https://github.com/yuhuibin/VimPilot/issues/new?template=feedback.md)** — Tell us what slowed you down, what you'd pay for, and how VimPilot compares to your current setup.
+- **[Share Feedback & Feature Requests](https://github.com/yuhuibin/VimPilot/issues/new?template=feedback.md)** — Tell us what worked great, what slowed you down, and what features you'd love to see next.
 - **[Report App Compatibility](https://github.com/yuhuibin/VimPilot/issues/new?template=app-compatibility.md)** — Found an app where hints, scrolling, or tiling behaves unexpectedly? Let us know!
 
 ---

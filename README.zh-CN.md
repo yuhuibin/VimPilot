@@ -22,7 +22,7 @@
   <img src="assets/hero-banner.jpg" alt="瞬键 VimPilot 宣传主图" width="100%" />
 </p>
 
-> **早期内测预览版（v0.1.0）** — 瞬键（VimPilot）是一款零第三方依赖的纯原生 Swift 菜单栏效率工具。本仓库仅用于发布内测安装包、展示视觉设计并收集商业化前期的真实使用反馈。
+> **早期内测预览版（v0.1.0）** — 瞬键（VimPilot）是一款零第三方依赖的纯原生 Swift 菜单栏效率工具。本仓库仅用于发布内测安装包、展示视觉设计并收集真实使用反馈。
 
 ---
 
@@ -100,9 +100,9 @@
 
 ## 内测调研与反馈
 
-瞬键目前处于商业化前置调研阶段，非常欢迎你分享真实使用体验：
+欢迎在使用过程中分享你的真实体验与建议：
 
-- **[提交使用反馈与需求建议](https://github.com/yuhuibin/VimPilot/issues/new?template=feedback.md)** — 告诉我们你最喜欢的特性、遇到的痛点以及期望的定价/订阅方式。
+- **[提交使用反馈与需求建议](https://github.com/yuhuibin/VimPilot/issues/new?template=feedback.md)** — 告诉我们你最喜欢的特性、遇到的痛点或期待的新功能。
 - **[反馈应用兼容性](https://github.com/yuhuibin/VimPilot/issues/new?template=app-compatibility.md)** — 如果在某款应用中标签、滚动或分屏表现不符合预期，欢迎提交报告帮助我们持续打磨。
 
 ---
